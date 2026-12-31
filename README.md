@@ -1,47 +1,31 @@
+## B Prithiraj
 
-[![bprithiraj](https://img.shields.io/badge/-bprithiraj-000000?style=for-the-badge&logo=react&logoColor=white&width="200"&heigth="200")](https://www.bprithiraj/)
+**Software Engineer II at Oracle** · Backend, Distributed Systems & Agentic AI · Hyderabad, India
 
-<h2> Hi, I'm Prithiraj ! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
+[Portfolio](https://bprithiraj1.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/bprithiraj/) · [Resume (PDF)](https://bprithiraj1.pages.dev/resume.pdf) · [LeetCode](https://leetcode.com/u/prithiraaaj/) · [prithirajb120@gmail.com](mailto:prithirajb120@gmail.com)
 
+---
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bprithiraj&label=Profile%20views&color=0e75b6&style=flat" alt="bprithiraj" /> </p>
+### What I Build
+- **Distributed Backend Systems:** High-throughput Java microservices, partitioned in-memory caching on **Oracle Coherence** (cut read latency by **88%**, `7.3s → 0.9s`), and **OpenAPI / Neo4j** data layers.
+- **Production Agentic AI Infrastructure:** Headless **LangGraph** workflows on OCI (cut manual failed-order triage by **>90%**, `~1 hr → <5 min`), OIDC-secured stateless HTTP **MCP** interoperability, and deterministic **OPA/Rego-WASM** policy engines (**sub-10ms** evaluation).
+- **Cloud-Native Delivery & Engineering Enablement:** Kubernetes, Helm, Podman, NGINX TLS, Prometheus observability, and reusable AI-assisted engineering workflows (**80% adoption** across a 60-engineer org).
 
+---
 
+### Featured Repositories
 
+| Repository | Focus | Stack |
+|---|---|---|
+| [**AegisResponseNet**](https://github.com/bprithiraj/AegisResponseNet) | Idempotent reservation API with transactional outbox, event deduplication, and crash recovery verified under forced JVM kills | `Java 21` `Spring Boot` `PostgreSQL` `Flyway` |
+| [**InferenceMesh**](https://github.com/bprithiraj/InferenceMesh) | OpenAI-compatible model-serving gateway with capability/health/latency routing, per-tenant rolling token limits, bounded queues, and SSE streaming | `Python` `FastAPI` `HTTPX` `Ollama` `Prometheus` |
+| [**FinAgentRiskOps**](https://github.com/bprithiraj/FinAgentRiskOps) | Evidence-grounded expense-policy review workflow with exact citation validation, durable human approval, and deterministic refusal gates | `Python` `LangGraph` `SQLite FTS5` `Ollama` |
 
+---
 
-- 🌱 I’m currently learning **LLMs,Transformers and LangChain**
-
-- 👯 I’m looking to collaborate on **Generative AI projects**
-
-- 📫 How to reach me **prithirajb120@gmail.com**
-
-- ⚡ Fun fact **Movie Buff and loves Football**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@b_prithiraj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@b_prithiraj" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/b-prithiraj-330098187/ target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/b-prithiraj-330098187" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/15477009/b-prithiraj target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="b prithiraj" height="30" width="40" /></a>
-<a href="https://kaggle.com/bprithiraj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="bprithiraj" height="30" width="40" /></a>
-<a href="https://www.facebook.com/profile.php?id=100005054056430 target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="prithi raj" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/prithiraaaj" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="prithiraaj" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/prithirajb120" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="prithirajb120" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/prithirajb120" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codeforces.svg" alt="prithirajb120" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-
-
-
-
-
-                                                                                                                
-                                                                                                                
-
-
-
-
+### Core Stack
+- **Languages:** Java, Python, SQL, TypeScript, C++, Rego
+- **Backend & Systems:** Microservices, REST, OpenAPI, Spring Boot, Helidon, FastAPI, gRPC, GraphQL, Event-Driven Systems, OAuth2, OIDC
+- **Agentic AI:** LangGraph, LangChain, MCP, Headless Agents, Structured Tool Calling, RAG, Human-in-the-Loop Agents, OCI GenAI
+- **Data & Caching:** Oracle Coherence, PostgreSQL, pgvector, Oracle DB, Kafka, Redis, Neo4j, ETL Pipelines
+- **Cloud & Reliability:** OCI, Kubernetes, Helm, Docker, Podman, GitLab CI, Prometheus, OpenTelemetry, OPA, WASM, Karate
